@@ -1,0 +1,33 @@
+{
+  "name": "Major CPGE · Anglais Scientifique",
+  "short_name": "Major CPGE",
+  "description": "Plateforme d'excellence hors-ligne pour majorer en anglais en CPGE scientifique (X-ENS, Mines-Ponts, Centrale-Supélec, CCINP).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f4ee",
+  "theme_color": "#0f5c4d",
+  "lang": "fr",
+  "categories": ["education", "books", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "major-anglais-cpge",
+  "version": "2.0.0",
+  "description": "Application complète et hors-ligne pour majorer en anglais en CPGE scientifique (X-ENS, Mines-Ponts, Centrale-Supélec, CCINP).",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
